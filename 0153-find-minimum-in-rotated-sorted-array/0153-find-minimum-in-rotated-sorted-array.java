@@ -1,21 +1,26 @@
 class Solution {
     public int findMin(int[] nums) {
-        return bs(nums);
+        return solve(nums);
     }
-    
-    private int bs(int[] nums) {
-        int si = 0;
-        int ei = nums.length - 1;
 
-        while (si < ei) {
+    private int solve(int[] nums) {
+        int n = nums.length;
+
+        int si = 0, ei = nums.length - 1;
+
+        while (si <= ei) {
             int mid = si + (ei - si) / 2;
 
-            if (nums[mid] > nums[ei]) {
+            if (nums[si] <= nums[ei]) {
+                return nums[si];
+            }
+            
+            if (nums[si] <= nums[mid]) {
                 si = mid + 1;
             } else {
                 ei = mid;
             }
         }
-        return nums[ei];
+        return -1;
     }
 }
