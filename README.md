@@ -171,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0036-valid-sudoku) |
 | [0127-word-ladder](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
@@ -496,6 +497,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0072-edit-distance) |
 | [0127-word-ladder](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0127-word-ladder) |
@@ -733,6 +735,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/0209-minimum-size-subarray-sum) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/sunilthakurr/LeetCode-Problems/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
